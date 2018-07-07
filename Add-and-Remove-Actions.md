@@ -1,12 +1,12 @@
 Yeah, we can forget them by accident. And, when we log some of these useless actions, we need to remove them. There is how to do them:
 
-Log Action:
+## Log Action:
 ```c#
 object actionlist = new ActionLogger();
 actionlist.LogAction("play a video game");
 ```
 
-Remove Action:
+## Remove Action:
 ```c#
 object actionlist = new ActionLogger();
 
